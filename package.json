@@ -1,0 +1,17 @@
+{
+  "name": "task_mvc_app",
+  "version": "1.0.0",
+  "description": "Task APP, model veiw model app, using CRUD opreation (Create, Read, Update, and Delete,",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Adam Abaker Ahmed my FB account ( https://www.facebook.com/adam.abaker.pro ) Email me on ( adam.abaker.dev@gmail.com )",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
